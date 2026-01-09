@@ -1,6 +1,4 @@
-// 
-// VARIABLES GLOBALES
-// 
+
 let mapInstance = null;
 
 const pages = document.querySelectorAll('.page');
@@ -24,9 +22,6 @@ const backHomeBtn = document.querySelector('.back-home-btn button');
 const PREF_KEY = 'promoENI-prefs';
 
 
-// 
-// FONCTIONS DE GESTION DE LA CARTE LEAFLET
-// 
 function initMap(students) {
   if (mapInstance) {
     mapInstance.remove();
@@ -57,9 +52,7 @@ function initMap(students) {
   setTimeout(() => mapInstance.invalidateSize(), 200);
 }
 
-// 
-// CHARGEMENT DES DONNÉES
-//
+
 async function loadStudents() {
   const res = await fetch('promo.json');
   const data = await res.json();
@@ -75,9 +68,7 @@ async function loadStudents() {
   return data.apprenants || [];
 }
 
-// 
-// GESTION PRÉFÉRENCES
-// 
+
 function loadPrefs() {
   try {
     return JSON.parse(localStorage.getItem(PREF_KEY)) || {
@@ -114,9 +105,7 @@ function fillPrefsForm() {
   });
 }
 
-// 
-// AFFICHAGE DES ÉLÈVES
-// 
+
 function renderStudents(students) {
   studentsContainer.innerHTML = '';
 
@@ -140,9 +129,7 @@ function renderStudents(students) {
   });
 }
 
-// 
-// AFFICHAGE PAGE INFOS
-// 
+
 function renderInfosPage(students) {
   document.getElementById('promo-nom').textContent = window.promoInfo.nom;
   document.getElementById('promo-debut').textContent = window.promoInfo.debut;
@@ -168,9 +155,7 @@ function renderInfosPage(students) {
   `;
 }
 
-//
-// MODAL
-// 
+
 function openModal(student) {
   modalName.textContent = `${student.prenom} ${student.nom}`;
   modalCity.textContent = student.ville;
@@ -181,17 +166,15 @@ function openModal(student) {
 modalClose.onclick = () => modal.classList.add('hidden');
 modalBackdrop.onclick = () => modal.classList.add('hidden');
 
-// 
-// NAVIGATION
-// 
+
 function switchPage(target) {
   pages.forEach(p => p.classList.toggle('active', p.id === `page-${target}`));
   navButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.page === target));
 
-  // Affiche ou cache bouton retour à l'accueil
+  
   backHomeBtn.parentElement.style.display = (target === 'home') ? 'none' : 'block';
 
-  // Initialisation carte si besoin
+  
   if (target === 'map' && window.studentsData) {
     setTimeout(() => initMap(window.studentsData), 150);
   }
@@ -203,14 +186,12 @@ navButtons.forEach(btn => {
   });
 });
 
-// Bouton retour accueil
+
 backHomeBtn.addEventListener('click', () => {
   switchPage('home');
 });
 
-// 
-// GESTION BOUTONS AFFICHAGE LISTE/CARTES
-// 
+
 btnList.addEventListener('click', () => {
   applyDisplay('list');
   savePrefs({ ...loadPrefs(), display: 'list' });
@@ -221,9 +202,7 @@ btnCards.addEventListener('click', () => {
   savePrefs({ ...loadPrefs(), display: 'cards' });
 });
 
-// 
-// GESTION FORMULAIRE PRÉFÉRENCES
-// 
+
 prefsForm.addEventListener('submit', e => {
   e.preventDefault();
   const formData = new FormData(prefsForm);
@@ -239,9 +218,7 @@ prefsForm.addEventListener('submit', e => {
   alert('Préférences enregistrées !');
 });
 
-// 
-// INITIALISATION PRINCIPALE
-// 
+
 (async function init() {
   const prefs = loadPrefs();
 
