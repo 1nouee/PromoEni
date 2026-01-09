@@ -1,0 +1,249 @@
+{
+  "nomPromo": "ENI Fullstack JS Promo 01/2026",
+  "dateDebut": "06/01/2026",
+  "dateFin": "17/12/2026",
+  "description": "Formation Développeur Fullstack JavaScript (React 18, Node.js 20, MongoDB 7) - Titre Pro Concepteur Développeur d'Applications (RNCP31114) - 13 mois en alternance à Fontainebleau.",
+  "nombreApprenants": 20,
+  "apprenants": [
+    {
+      "id": 1,
+      "nom": "DUPONT",
+      "prenom": "Marie",
+      "ville": "Paris 11e",
+      "avatar": "avatar1.jpg",
+      "anecdotes": "Ex-designer → passionnée React & Figma. Première de promo !",
+      "coordonnees": {
+        "latitude": "48.856614",
+        "longitude": "2.3522219"
+      }
+    },
+    {
+      "id": 2,
+      "nom": "MARTIN",
+      "prenom": "Paul",
+      "ville": "Lyon 3e",
+      "avatar": "",
+      "anecdotes": "Freelance Node.js → Express & Socket.io expert",
+      "coordonnees": {
+        "latitude": "45.764043",
+        "longitude": "4.835659"
+      }
+    },
+    {
+      "id": 3,
+      "nom": "BERNARD",
+      "prenom": "Sophie",
+      "ville": "Marseille 6e",
+      "avatar": "",
+      "anecdotes": "MongoDB Admin certifiée. Fan de Mongoose ODM",
+      "coordonnees": {
+        "latitude": "43.296482",
+        "longitude": "5.36978"
+      }
+    },
+    {
+      "id": 4,
+      "nom": "DUBOIS",
+      "prenom": "Lucas",
+      "ville": "Bordeaux",
+      "avatar": "",
+      "anecdotes": "TailwindCSS + TypeScript. Projet pers. en Vite",
+      "coordonnees": {
+        "latitude": "44.837789",
+        "longitude": "-0.57918"
+      }
+    },
+    {
+      "id": 5,
+      "nom": "THOMAS",
+      "prenom": "Clara",
+      "ville": "Toulouse",
+      "avatar": "",
+      "anecdotes": "React Native → 1ère app mobile publiée",
+      "coordonnees": {
+        "latitude": "43.604652",
+        "longitude": "1.444209"
+      }
+    },
+    {
+      "id": 6,
+      "nom": "PETIT",
+      "prenom": "Noah",
+      "ville": "Rennes",
+      "avatar": "",
+      "anecdotes": "Cybersécu → OWASP Top 10 validé",
+      "coordonnees": {
+        "latitude": "48.111338",
+        "longitude": "-1.674289"
+      }
+    },
+    {
+      "id": 7,
+      "nom": "ROBERT",
+      "prenom": "Léa",
+      "ville": "Nantes",
+      "avatar": "",
+      "anecdotes": "Mini-jeu Phaser 3 → 500+ joueurs",
+      "coordonnees": {
+        "latitude": "47.225853",
+        "longitude": "-1.617844"
+      }
+    },
+    {
+      "id": 8,
+      "nom": "DURAND",
+      "prenom": "Hugo",
+      "ville": "Lille",
+      "avatar": "",
+      "anecdotes": "PostgreSQL + Prisma. Fan SQL optimisé",
+      "coordonnees": {
+        "latitude": "50.62925",
+        "longitude": "3.057256"
+      }
+    },
+    {
+      "id": 9,
+      "nom": "LEROY",
+      "prenom": "Clara",
+      "ville": "Nice",
+      "avatar": "",
+      "anecdotes": "Next.js 14 → App SSR en prod",
+      "coordonnees": {
+        "latitude": "43.710173",
+        "longitude": "7.262551"
+      }
+    },
+    {
+      "id": 10,
+      "nom": "MOREAU",
+      "prenom": "Tom",
+      "ville": "Strasbourg",
+      "avatar": "",
+      "anecdotes": "NestJS + microservices",
+      "coordonnees": {
+        "latitude": "48.573405",
+        "longitude": "7.752111"
+      }
+    },
+    {
+      "id": 11,
+      "nom": "SIMON",
+      "prenom": "Julie",
+      "ville": "Montpellier",
+      "avatar": "",
+      "anecdotes": "MongoDB Aggregation Pipeline experte",
+      "coordonnees": {
+        "latitude": "43.61191",
+        "longitude": "3.87673"
+      }
+    },
+    {
+      "id": 12,
+      "nom": "LAURENT",
+      "prenom": "Maxime",
+      "ville": "Saint-Étienne",
+      "avatar": "",
+      "anecdotes": "GraphQL + Apollo Server",
+      "coordonnees": {
+        "latitude": "45.439687",
+        "longitude": "4.387178"
+      }
+    },
+    {
+      "id": 13,
+      "nom": "MICHEL",
+      "prenom": "Sarah",
+      "ville": "Le Havre",
+      "avatar": "",
+      "anecdotes": "Figma → React component library",
+      "coordonnees": {
+        "latitude": "49.494367",
+        "longitude": "0.107873"
+      }
+    },
+    {
+      "id": 14,
+      "nom": "LEFEBVRE",
+      "prenom": "Antoine",
+      "ville": "Toulon",
+      "avatar": "",
+      "anecdotes": "FastAPI + Python → side project",
+      "coordonnees": {
+        "latitude": "43.124427",
+        "longitude": "5.931079"
+      }
+    },
+    {
+      "id": 15,
+      "nom": "ROUX",
+      "prenom": "Camille",
+      "ville": "Grenoble",
+      "avatar": "",
+      "anecdotes": "Algo LeetCode 200+ résolus",
+      "coordonnees": {
+        "latitude": "45.188529",
+        "longitude": "5.729617"
+      }
+    },
+    {
+      "id": 16,
+      "nom": "FONTAINE",
+      "prenom": "Louis",
+      "ville": "Dijon",
+      "avatar": "",
+      "anecdotes": "Docker + CI/CD GitHub Actions",
+      "coordonnees": {
+        "latitude": "47.321580",
+        "longitude": "5.045880"
+      }
+    },
+    {
+      "id": 17,
+      "nom": "CHEVALIER",
+      "prenom": "Manon",
+      "ville": "Angers",
+      "avatar": "",
+      "anecdotes": "CSS Grid + animations GSAP",
+      "coordonnees": {
+        "latitude": "47.478320",
+        "longitude": "-0.563181"
+      }
+    },
+    {
+      "id": 18,
+      "nom": "BOYER",
+      "prenom": "Nolan",
+      "ville": "Villeurbanne",
+      "avatar": "",
+      "anecdotes": "TypeScript strict mode → 0 erreur",
+      "coordonnees": {
+        "latitude": "45.771939",
+        "longitude": "4.883936"
+      }
+    },
+    {
+      "id": 19,
+      "nom": "CARON",
+      "prenom": "Élise",
+      "ville": "Clermont-Ferrand",
+      "avatar": "",
+      "anecdotes": "Vitest + Playwright → 95% coverage",
+      "coordonnees": {
+        "latitude": "45.777659",
+        "longitude": "3.073934"
+      }
+    },
+    {
+      "id": 20,
+      "nom": "MEUNIER",
+      "prenom": "Théo",
+      "ville": "Amiens",
+      "avatar": "",
+      "anecdotes": "Git Flow + Conventional Commits",
+      "coordonnees": {
+        "latitude": "49.894946",
+        "longitude": "2.083340"
+      }
+    }
+  ]
+}
